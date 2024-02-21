@@ -34,4 +34,4 @@ As a member of the Saints Security Group LLC team, it's essential to embody our 
 
 ## Additional Resources
 
-For more information about our company, including policies, procedures, and resources available to staff members, please refer to the [Staff Wiki homepage](home.md).
+For more information about our company, including policies, procedures, and resources available to staff members, please refer to the [Staff Wiki homepage](https://github.com/SaintsSec/Staff/wiki).
